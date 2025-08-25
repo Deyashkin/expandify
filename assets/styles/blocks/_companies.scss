@@ -1,0 +1,115 @@
+@use '../helpers/index' as *;
+
+
+.companies {
+  position: relative;
+
+  &__wrapper {
+    padding-top: rem(75);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: rem(20);
+  }
+
+  &__thanks {
+    position: relative;
+    padding: 0 rem(30);
+    height: rem(100);
+    background-color: #00718f;
+    border-radius: 20px 0 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: transform .2s;
+
+    @include laptop {
+      width: rem(180);
+    }
+
+    @include tablet {
+      display: none;
+    }
+
+    &:before,
+    &:after {
+      content: "";
+      position: absolute;
+      left: 100%;
+      bottom: 0;
+      width: 40px;
+      height: 40px;
+      background-color: #00718f;
+      mask-image: linear-gradient(to top, #000, #000),
+      radial-gradient(circle 25px at center, #000 80%, transparent 81%);
+      mask-size: 20px 20px, 100%;
+      mask-position: bottom left, center;
+      mask-repeat: no-repeat, repeat;
+      mask-composite: subtract;
+    }
+
+    &:after {
+      top: 0;
+      bottom: unset;
+      mask-position: top left, center;
+    }
+
+    &:hover {
+      transform: translateX(20px);
+    }
+  }
+
+  &__brands {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-grow: 1;
+    height: 100px;
+    padding-inline: rem(30);
+    background-color: #00718f;
+    border-radius: 20px;
+    font-size: 25px;
+
+    &-slider {
+      display: flex;
+      justify-content: start;
+      column-gap: rem(50);
+      scroll-snap-type: x mandatory;
+      overflow-x: scroll;
+    }
+  }
+}
+
+/* Основная полоса прокрутки */
+.companies__brands-slider::-webkit-scrollbar {
+  margin-top: 10px;
+  height: 3px; /* Толщина */
+  border-radius: 2px;
+
+
+  /* Дорожка (фон под скроллбаром) */
+  &-track {
+    //background: transparent;
+  }
+
+  /* Сам ползунок */
+  &-thumb {
+    background: rgba(255, 255, 255, 0.1); /* Белый цвет с 40% прозрачности */
+    border-radius: 2px;
+    transition: background 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+
+
+    &:hover {
+      background: rgba(255, 255, 255, 1); /* Полностью белый */
+    }
+  }
+}
+
+
+
+
+
+
+

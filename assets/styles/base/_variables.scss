@@ -1,0 +1,54 @@
+@use '../helpers/index' as *;
+
+:root {
+  --color-white: #ffffff;
+  --color-black: #191B27;
+
+  --color-dark-deep: #212131;
+  --color-dark-deep-transparent-90: rgba(33, 33, 49, 0.9);
+  --color-dark-deep-transparent-98: rgba(33, 33, 49, 0.98);
+  --color-dark: #223A4D;
+
+  --color-middle-blue: #01637E;
+  --color-midle-teal: #00CC9B;
+
+  --color-light-blue: #65D5DE;
+  --color-light-teal: #9fb1b9;
+
+  --color-grey-dark: #5F9F9F;
+  --color-grey-light: #89C7C7;
+
+  --color-text-dark: #212131;
+  --color-text-light: #ffffff;
+  --color-text-light-grey: #9FB1B9;
+  --color-text-grey: #777777;
+
+  --color-yellow: #FED148;
+  --color-pink-deep: #D54378;
+  --color-purple: #805DC0;
+
+  --border: #{rem(1)} solid var(--color-light-blue);
+  --border-accent: #{rem(1)} solid var(--color-midle-teal);
+
+  --border-radius-extra-small: #{rem(12)};
+  --border-radius-small: #{rem(18)};
+  --border-radius-medium: #{rem(28)};
+  --border-radius-large: #{rem(35)};
+  --border-radius-extra-large: #{rem(55)};
+
+  --font-family-base: 'Inter', sans-serif;
+  --font-family-accent: 'Kumb-Sans', sans-serif;
+
+  --container-width: #{rem(1600)};
+  --container-padding-x: #{rem(24)};
+
+  --transition-duration: 0.2s;
+
+  --padding-block: #{rem(70)};
+
+  @include laptop {
+    --container-width: #{rem(1280)};
+  }
+
+}
+

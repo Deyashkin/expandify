@@ -1,0 +1,57 @@
+@use '../helpers/index' as *;
+
+.swiper-cases .swiper {
+  width: 100%;
+  //height: 100%;
+  height: rem(780);
+  margin-left: auto;
+  margin-right: auto;
+
+  @include mobile {
+    //height: rem(780);
+    height: auto !important;
+  }
+
+  }
+
+.swiper-cases .swiper-slide {
+  padding-top: 0;
+  height: calc((100% - 30px) / 2) !important;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include mobile {
+    height: auto !important; /* Автоматическая высота для слайдов */
+  }
+}
+
+.swiper-cases {
+  position: relative;
+  max-width: 81%;
+  margin: 0 auto;
+
+  @include laptop {
+    max-width: 100%;
+  }
+
+  .swiper-pagination {
+    position: absolute;
+    bottom: -70px; // можешь подстроить по своему стилю
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 5;
+  }
+}
+
+.swiper-container-cases {
+  overflow: hidden; // ← контроль здесь
+  position: relative;
+}
+
+.casesSwiper {
+  overflow: visible !important;  // ← чтобы Swiper корректно работал
+}

@@ -1,0 +1,42 @@
+@use '../helpers/index' as *;
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: rem(14);
+  background-color: var(--color-dark);
+  color: var(--color-light-blue);
+  border: 1px solid var(--color-light-blue);
+  border-radius: var(--border-radius-small);
+  white-space: nowrap;
+
+
+
+  @include laptop {
+    padding: rem(14) rem(20);
+    font-size: rem(14);
+    border-radius: var(--border-radius-extra-small);
+  }
+
+  &:hover {
+    color: var(--color-midle-teal);
+    border: 1px solid var(--color-midle-teal);
+
+  }
+
+  &-accent {
+    color: var(--color-text-dark);
+    background: linear-gradient(180deg, #5ee1c7 0%, #76ec88 100%);
+    letter-spacing: 0.07em;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    &:hover {
+      color: var(--color-white);
+    }
+  }
+
+
+}
+

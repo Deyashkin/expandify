@@ -1,0 +1,88 @@
+@use '../helpers/index' as *;
+
+.hero {
+  &__main {
+    padding-inline: rem(74);
+
+    @include tablet-above {
+
+      display: grid;
+      grid-template-columns: 60% auto;
+      grid-template-areas:
+            'body slider'
+            'resources-preview slider';
+    }
+
+    @include mobile {
+      padding-inline: rem(20);
+    }
+  }
+
+  &__body {
+    grid-area: body;
+    padding-top: rem(75);
+    margin-bottom: rem(30);
+
+    @include laptop {
+      padding-top: rem(100);
+    }
+
+    @include tablet {
+      padding-right: 0;
+      padding-top: rem(40);
+      padding-bottom: rem(30);
+    }
+
+    @include mobile {
+      padding-bottom: 0;
+    }
+
+  }
+
+  &__subtitle {
+    @include fluid-text(30, 18);
+
+    color: var(--color-text-light-grey);
+
+    &:not(:last-child) {
+      margin-bottom: rem(30);
+    }
+  }
+
+  &__title {
+    &:not(:last-child) {
+      margin-bottom: rem(50);
+
+      @include mobile {
+        margin-bottom: rem(30);
+        font-size: rem(30);
+      }
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    column-gap: rem(30);
+  }
+
+  & button:not(:last-child) {
+    margin-bottom: rem(30);
+  }
+
+
+  &__resources-preview {
+    grid-area: resources-preview;
+    max-width: rem(450);
+  }
+
+  &__slider {
+    grid-area: slider;
+  }
+
+}
+
+.hero_buttons button:first-of-type {
+  margin-bottom: 30px;
+}

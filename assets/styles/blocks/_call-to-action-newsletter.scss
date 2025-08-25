@@ -1,0 +1,14 @@
+@use '../helpers/index' as *;
+
+.cta-newsletter {
+    background-color: var(--color-dark);
+
+    &__icon {
+        margin-bottom: rem(20);
+    }
+
+    &__subtitle {
+        margin-bottom: rem(20);
+    }
+
+}

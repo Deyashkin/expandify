@@ -1,0 +1,34 @@
+@use '../helpers/index' as *;
+
+
+.swiper-reviews .swiper-slide {
+  padding-top: rem(50);
+  //width: 360px !important;    /* Фиксированная ширина слайда */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  flex-shrink: 0;             /* Запрещает сжаться слайду */
+}
+
+//.reviewsSwiper .swiper-pagination {
+//  --swiper-pagination-bottom: -70px;
+//}
+
+
+.swiper-reviews {
+  position: relative;
+
+  .swiper-pagination {
+    position: absolute;
+    bottom: -70px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 5;
+  }
+}
+
+.reviewsSwiper {
+  overflow: hidden;
+}

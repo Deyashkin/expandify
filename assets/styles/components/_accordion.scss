@@ -1,0 +1,69 @@
+@use '../helpers/index' as *;
+
+.accordion  {
+  margin-left: rem(50);
+
+  &-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 500ms;
+
+    &[aria-hidden="false"] {
+      grid-template-rows: 1fr;
+    }
+
+    & > div {
+      overflow: hidden;
+    }
+
+    & p {
+      margin-bottom: rem(30);
+    }
+  }
+
+  //&-panel {
+  //  margin-bottom: rem(40);
+  //}
+
+  &-title {
+    position: relative;
+    margin-bottom: rem(30);
+    border-bottom: 1px solid var(--color-light-blue);
+  }
+
+  &-trigger {
+    margin-bottom: rem(30);
+    background: transparent;
+    border: 0;
+    font: inherit;
+    color: inherit;
+
+    &[aria-expanded="true"] {
+      color: var(--color-light-blue);
+    }
+
+    &[aria-expanded="true"] .accordion__icon {
+      transform: rotate(90deg);
+    }
+  }
+
+  &__icon {
+    content: "";
+    position: absolute;
+    width: rem(30);
+    height: rem(30);
+    top: rem(12);
+    left: rem(-50);
+    padding: rem(9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-light-blue);
+    fill: var(--color-light-blue);
+    border-radius: rem(9);
+    transition: transform 500ms;
+  }
+}
+
+
+

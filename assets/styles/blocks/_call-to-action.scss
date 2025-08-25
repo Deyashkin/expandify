@@ -1,0 +1,40 @@
+@use '../helpers/index' as *;
+
+
+.cta {
+  margin: 0 auto;
+  max-width: 1000px;
+  margin-block: rem(150);
+  padding: rem(70);
+  background-color: var(--color-dark-deep);
+  border: var(--border);
+  border-radius: var(--border-radius-extra-large);
+
+
+
+  @include tablet {
+    margin-inline: rem(30);
+  }
+
+  @include mobile {
+    margin-top: rem(100);
+    margin-bottom: rem(50);
+
+  }
+
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__title {
+    margin-bottom: rem(20);
+  }
+
+  &__subtitle {
+    font-size: 22px;
+    font-weight: 300;
+  }
+}

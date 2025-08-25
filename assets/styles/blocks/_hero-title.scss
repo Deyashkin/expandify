@@ -1,0 +1,67 @@
+@use '../helpers/index' as *;
+
+.hero {
+
+  &__title {
+
+    &:not(:last-child) {
+      margin-bottom: rem(50);
+    }
+  }
+}
+
+
+.wrapper {
+  max-width: 500px;
+}
+
+.typing-container {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+}
+.static-text {
+  display: inline;
+  color: white;
+
+}
+
+.dynamic-text {
+  display: inline;
+  white-space: nowrap; /* Запрещает перенос текста на новую строку */
+  font-weight: bold;
+  color: var(--color-midle-teal);
+}
+
+.cursor {
+  display: inline-block;
+  width: rem(3);
+  height: rem(30);
+  background: var(--color-midle-teal);
+  //margin-left: 2px;
+  animation: blink 0.7s infinite;
+
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@media (min-width: 1024px) and (max-width: 1120px) {
+  .dynamic-text-container {
+    display: block; /* Динамический текст + курсор будут на новой строке */
+  }
+}
+
+@media (max-width: 440px) {
+  .dynamic-text-container {
+    display: block; /* Динамический текст + курсор будут на новой строке */
+  }
+}
+
+
+
+
+
+
+
+

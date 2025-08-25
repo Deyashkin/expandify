@@ -1,0 +1,37 @@
+@use '../helpers/index' as *;
+
+.slider-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include mobile {
+    width: 100%;
+  }
+}
+
+.heroSwiper {
+  width: fluid(500, 400);
+
+  @include tablet {
+    width: fluid(600, 400);
+  }
+}
+
+.heroSwiper .swiper-slide {
+  padding-top: rem(60);
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: grab;
+}
+
+.heroSwiper .swiper-slide img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+

@@ -1,0 +1,48 @@
+@use '../helpers/index' as *;
+
+.person-card {
+  max-width: rem(320);
+
+
+  &__image {
+    background: linear-gradient(180deg, #223a4d 0%, #212030 70%);
+    border: var(--border);
+    border-radius: var(--border-radius-extra-large);
+    margin-bottom: rem(30);
+  }
+
+
+  &__content {
+    padding-inline: rem(30);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  &__name {
+    font-weight: 600;
+    font-size: 22px;
+  }
+
+  &__soc1als {
+    display: none;
+    //display: flex;
+    //column-gap: rem(10);
+
+  }
+
+  &__soc1als-item {
+
+  }
+
+  &__soc1als-link:hover {
+    fill: var(--color-midle-teal);
+  }
+
+}

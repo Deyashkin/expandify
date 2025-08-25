@@ -1,0 +1,74 @@
+@use './functions' as *;
+
+// .98 - избежать багов с точной ширины вьюпорта на некоторых устройствах.
+
+$laptop: 1440.98;
+$tablet: 1023.98;
+$mobile: 767.98;
+$mobile-s: 480.98;
+
+@mixin laptop-above {                  // Больше, чем 1440.98px
+  @media (width > rem($laptop)) {
+    @content;
+  }
+}
+
+@mixin laptop {                       // Всё до 1440.98px
+  @media (width <= rem($laptop)) {
+    @content;
+  }
+}
+
+@mixin tablet-above {                  // Больше, чем 1023.98px
+  @media (width > rem($tablet)) {
+    @content;
+  }
+}
+
+@mixin tablet {                        // Всё до 1023.98px
+  @media (width <= rem($tablet)) {
+    @content;
+  }
+}
+
+@mixin mobile-above {                  // Больше, чем 767.98px
+  @media (width > rem($mobile)) {
+    @content;
+  }
+}
+
+@mixin mobile {                       // Всё до 767.98px
+  @media (width <= rem($mobile)) {
+    @content;
+  }
+}
+
+@mixin mobile-s-above {               // Больше, чем 480.98px
+  @media (width > rem($mobile-s)) {
+    @content;
+  }
+}
+
+@mixin mobile-s {                       // Всё до 480.98px
+  @media (width <= rem($mobile-s)) {
+    @content;
+  }
+}
+
+// Предотвратить залипание hover эффекта на touch скринах
+
+@mixin hover($hasActiveEffectOnMobile: true) {
+  @media (any-hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+
+  @if ($hasActiveEffectOnMobile) {
+    @media (any-hover: none) {
+      &:active {
+        @content;
+      }
+    }
+  }
+}

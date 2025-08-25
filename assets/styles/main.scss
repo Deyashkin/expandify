@@ -1,0 +1,62 @@
+@use 'base/normalize';
+@use 'base/fonts';
+@use 'base/variables';
+@use 'base/utils';
+@use 'base/globals';
+
+
+@use 'blocks/call-to-action';
+@use 'blocks/case-studies';
+@use 'blocks/card';
+@use 'blocks/companies';
+@use 'blocks/grid';
+@use 'blocks/hero';
+@use 'blocks/hero-title';
+@use 'blocks/niches';
+@use 'blocks/our-team';
+@use 'blocks/resources-preview';
+@use 'blocks/section';
+@use 'blocks/person-card';
+@use 'blocks/slider-cases';
+@use 'blocks/slider-hero';
+@use 'blocks/slider-reviews';
+@use 'blocks/tabs';
+@use 'blocks/case-overview';
+@use 'blocks/title';
+@use 'blocks/list-image';
+@use 'blocks/text-image';
+@use 'blocks/call-to-action-newsletter';
+
+
+@use 'blocks/hero-page';
+
+@use 'components/accordion';
+@use 'components/button';
+@use 'components/burger-button';
+@use 'components/case-card';
+@use 'components/form';
+@use 'components/footer';
+@use 'components/header';
+@use 'components/icon';
+@use 'components/logo';
+@use 'components/modal-zoom';
+@use 'components/modal-offer';
+@use 'components/review-card';
+@use 'components/soc1als';
+@use 'components/team';
+@use 'components/tooltips';
+@use 'components/image-block';
+@use 'components/talk-to-cmo';
+
+
+
+
+
+
+
+
+
+//
+//.header, footer,.hero,.tabs, .case-studies, .cta, .niches, .reviews {
+//  display: none !important;
+//}

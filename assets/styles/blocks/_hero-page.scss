@@ -1,0 +1,15 @@
+@use '../helpers/index' as *;
+
+.hero-page {
+  padding-block: rem(120);
+
+  &__title {
+  text-align: center;
+    line-height: 130%;
+  }
+
+  &__subtitle {
+    font-size: rem(22);
+    margin-bottom: rem(30);
+  }
+}

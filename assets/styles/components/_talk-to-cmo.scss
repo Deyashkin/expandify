@@ -1,0 +1,38 @@
+@use '../helpers/index' as *;
+
+.talk-to-cmo {
+  display: flex;
+
+
+
+  &__image {
+    width: rem(80);
+    margin-right: rem(20);
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__text {
+    margin-bottom: rem(10);
+  }
+
+  &__phone-link {
+    display: flex;
+    align-items: center;
+    color: #9FB1B9;
+
+    &-icon {
+      fill: var(--color-text-light);
+      margin-right: rem(5);
+
+    }
+
+    &:hover .talk-to-cmo__phone-link-icon {
+      fill: var(--color-midle-teal);
+    }
+  }
+}

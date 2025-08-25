@@ -1,0 +1,6 @@
+RewriteEngine On
+# Если запрошенный ресурс не является папкой,
+# и существует файл с добавлением .php – перенаправляем запрос:
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]

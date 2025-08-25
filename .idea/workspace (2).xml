@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2f8c8dd4-da79-4166-a8f5-17154e06f6dc" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2ro2b2YpYHPZoBMdJvLMNUUxqYV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;Q:/LESSONS/Front-End/ITlogia/Модуль 3. CSS/Контрольное задание 5&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.nasller.CodeGlancePro&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.2609582&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="Q:\WEB_PROJECTS\SITE_Expandify.pro\Site\fonts" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-WS-242.23726.96" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2f8c8dd4-da79-4166-a8f5-17154e06f6dc" name="Changes" comment="" />
+      <created>1737211174976</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1737211174976</updated>
+      <workItem from="1737211175998" duration="368000" />
+      <workItem from="1737213229423" duration="11447000" />
+      <workItem from="1737290597392" duration="1554000" />
+      <workItem from="1737300502678" duration="11184000" />
+      <workItem from="1737378871326" duration="11018000" />
+      <workItem from="1737480230178" duration="2654000" />
+      <workItem from="1737649715167" duration="10040000" />
+      <workItem from="1737735548888" duration="7193000" />
+      <workItem from="1737803749274" duration="3910000" />
+      <workItem from="1737840127899" duration="15987000" />
+      <workItem from="1737917821422" duration="434000" />
+      <workItem from="1737918266988" duration="79000" />
+      <workItem from="1737918352718" duration="5633000" />
+      <workItem from="1738082978098" duration="119000" />
+      <workItem from="1738083103789" duration="705000" />
+      <workItem from="1738093833157" duration="7639000" />
+      <workItem from="1738218116725" duration="40295000" />
+      <workItem from="1738435880198" duration="3351000" />
+      <workItem from="1738478382367" duration="51969000" />
+      <workItem from="1738676970496" duration="9276000" />
+      <workItem from="1738739955095" duration="7248000" />
+      <workItem from="1739180427687" duration="8000" />
+      <workItem from="1739637330469" duration="105000" />
+      <workItem from="1739737971279" duration="8261000" />
+      <workItem from="1739792798332" duration="626000" />
+      <workItem from="1739873345074" duration="3358000" />
+      <workItem from="1740140713473" duration="5725000" />
+      <workItem from="1740151975031" duration="3608000" />
+      <workItem from="1740403461368" duration="6400000" />
+      <workItem from="1740501204044" duration="278000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

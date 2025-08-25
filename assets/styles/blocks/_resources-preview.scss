@@ -1,0 +1,22 @@
+@use '../helpers/index' as *;
+
+.resources-preview {
+
+  &__description {
+    margin-bottom: rem(30);
+    font-size: rem(24);
+    font-weight: 300;
+
+    @include mobile {
+      font-size: fluid(24, 18);
+    }
+  }
+
+  &__team {
+    margin-top: rem(40);
+    float: right;
+    margin-left: 1rem;
+    shape-outside: border-box;
+
+  }
+}

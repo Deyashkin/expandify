@@ -1,0 +1,25 @@
+@use '../helpers/index' as *;
+
+
+.image-block {
+  position: relative;
+  max-height: rem(800);
+
+  & img {
+    position: relative;
+    border-radius: var(--border-radius-small);
+    will-change: transform; /* Оптимизация для анимации */
+  }
+
+  &__image-back {
+    z-index: -1;
+    transform: translateX(-25%) translateY(-70%) ;
+
+  }
+
+  &__image-front {
+    transform: translateX(25%) translateY(10%);
+  }
+
+
+}

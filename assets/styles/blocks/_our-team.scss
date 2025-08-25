@@ -1,0 +1,49 @@
+@use '../helpers/index' as *;
+
+.our-team {
+  margin-top: rem(120);
+  padding-block: rem(120);
+
+  &__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: rem(80);
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: repeat(1, 1fr);
+      grid-template-rows: repeat(4, auto);
+      gap: rem(50);
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  }
+
+  &__subtitle {
+    width: 100%;
+    color: var(--color-light-teal);
+    margin-bottom: rem(30);
+  }
+
+  &__title {
+    margin-bottom: rem(30);
+  }
+
+  &__description {
+    @include mobile {
+      max-width: 80%;
+      margin-bottom: rem(50);
+    }
+  }
+
+}

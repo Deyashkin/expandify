@@ -1,0 +1,28 @@
+@use '../helpers/index' as *;
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-light-blue);
+
+  & hover {
+    color: var(--color-midle-teal);
+  }
+
+  &::after {
+    --size: #{rem(20)};
+
+
+    @include square(var(--size));
+
+    content: '';
+    flex-shrink: 0;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    @include laptop {
+      --size: #{rem(20)};
+    }
+  }
+}

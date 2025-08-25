@@ -1,0 +1,75 @@
+@use '../helpers/index' as *;
+
+.review-card {
+    height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: rem(30);
+  color: var(--color-text-dark);
+  background-color: #fff;
+  border-radius: var(--border-radius-extra-large);
+  box-sizing: border-box;
+  text-align: start;
+  cursor: grab;
+
+  &__header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    column-gap: rem(10);
+    margin-bottom: rem(20);
+  }
+
+  &__person-image {
+    border-radius: 50%;
+    border: 1px solid var(--color-light-blue);
+  }
+
+  &__person-name {
+    color: var(--color-text-dark);
+  }
+
+  &__person-position{
+    font-size: rem(14);
+  }
+
+  &__body {
+    margin-bottom: rem(20);
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    cursor: text;
+  }
+}
+
+.review-card__body {
+  max-height: 200px;
+  overflow-y: auto;
+  scrollbar-width: thin;                            /* Тонкая полоса для Firefox */
+  scrollbar-color: var(--color-black) transparent; /* Цвет бегунка для Firefox */
+}
+
+/* Для WebKit-браузеров (Chrome, Edge, Safari) */
+.review-card__body::-webkit-scrollbar {
+  width: 4px;               /* Ширина полосы прокрутки */
+  background: transparent;  /* Убираем фон дорожки */
+}
+
+.review-card__body::-webkit-scrollbar-track {
+  background: transparent;  /* Фон трека (дорожки) */
+  border-radius: 50px;      /* Закругление краёв трека */
+}
+
+.review-card__body::-webkit-scrollbar-thumb {
+  background-color: var(--color-black);  /* Цвет бегунка */
+  border-radius: 50px;                   /* Закругление углов бегунка */
+  border: none;                          /* Убираем границы */
+}
+
+/* Убираем стрелки прокрутки */
+.review-card__body::-webkit-scrollbar-button {
+  display: none; /* Скрытие стрелок */
+}
+
+

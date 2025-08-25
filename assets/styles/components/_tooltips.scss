@@ -1,0 +1,54 @@
+@use '../helpers/index' as *;
+
+
+.tooltip {
+  position: relative;
+  color: var(--color-light-blue);
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &:hover {
+    color: var(--color-midle-teal);
+  }
+
+  &:hover .tooltip__link {
+    opacity: 1;
+    visibility: visible;
+    color: var(--color-text-light);
+  }
+
+  &__link {
+    position: absolute;
+    top: rem(50);
+    right: 0;
+    padding-block: rem(18);
+    padding-inline: rem(25);
+    text-wrap: nowrap;
+    background-color: var(--color-dark-deep-transparent-90);
+    border-radius: var(--border-radius-small);
+    border: 1px solid var(--color-light-blue);
+    z-index: 10;
+    box-sizing: border-box;
+    transition: 0.6s all ease;
+    opacity: 0;
+    visibility: hidden;
+
+    @include tablet {
+      position: static;
+     visibility: visible;
+      opacity: 1;
+      border: none;
+      color: var(--color-text-light);
+    }
+
+    &:hover {
+      color: var(--color-midle-teal) !important;
+    }
+  }
+
+}
+
